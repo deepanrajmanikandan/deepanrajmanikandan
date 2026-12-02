@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey there! 👋 I'm Deepan</h1>
+<h1 align="center">Hey there! 👋 I'm Deepanraj</h1>
 
 <h3 align="center">
   Aspiring Software Developer 🚀
