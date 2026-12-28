@@ -1,77 +1,104 @@
-<h1 align="center">Hey there! 👋 I'm Deepanraj</h1>
+<div align="center">
 
-<h3 align="center">
-  Aspiring Software Developer 🚀
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=DEEPANRAJ&fontSize=55&fontColor=58A6FF&animation=fadeIn&fontAlignY=45" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=550&lines=Java+Learner+%E2%98%95;Practicing+Data+Structures+%26+Algorithms;Learning+and+Building+Every+Day;Future+Software+Developer+%F0%9F%9A%80" alt="Typing animation" />
-</p>
+<h3>SOFTWARE DEVELOPER IN THE MAKING</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Java+Learner;DSA+Problem+Solver;Exploring+SQL;Building+My+Developer+Journey" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Focus-Software%20Development-58A6FF?style=flat-square" />
+<img src="https://img.shields.io/badge/Status-Learning-58A6FF?style=flat-square" />
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## `01` — About Me
 
-- 🚀 Aspiring Software Developer
-- ☕ Learning Java
-- 🧠 Practicing Data Structures and Algorithms
-- 📚 Improving my problem-solving skills
-- 🎯 Goal: Build real-world projects and grow as a developer
+```java
+public class Developer {
 
-## 🛠️ Tech Stack
+    String name = "Deepanraj";
+    String role = "Aspiring Software Developer";
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+    String[] learning = {
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL"
+    };
 
-## 📈 GitHub Stats
+    String goal = "Build. Learn. Improve.";
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=deepanrajmanikandan&show_icons=true&theme=tokyonight" height="165" alt="GitHub statistics" />
-  <img src="https://streak-stats.demolab.com?user=deepanrajmanikandan&theme=tokyonight" height="165" alt="GitHub streak" />
-</p>
+}
+```
 
+---
 
-## 💻 Skills
+## `02` — Technologies
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Data_Structures-Learning-blue?style=flat-square" alt="Data Structures - Learning" />
-  <img src="https://img.shields.io/badge/Problem_Solving-Practicing-green?style=flat-square" alt="Problem Solving - Practicing" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,mysql,git,github,vscode&theme=dark" />
 
+</div>
 
-## 🏆 LeetCode Progress
+---
 
-<p align="center">
-  <a href="https://leetcode.com/u/Deepanraj03/">
-    <img src="https://leetcard.jacoblin.cool/Deepanraj03?theme=dark&font=Fira%20Code&ext=heatmap" alt="Deepanraj03 LeetCode Stats" />
-  </a>
-</p>
+## `03` — GitHub Statistics
 
-<p align="center">
-  <a href="https://leetcode.com/u/Deepanraj03/">
-    View My LeetCode Profile ↗
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  💡 Practice daily. Improve continuously. 🚀
-</p>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=deepanrajmanikandan&show_icons=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&hide_border=false" />
 
-## 🔥 GitHub Contribution Graph
+<img width="48%" src="https://streak-stats.demolab.com?user=deepanrajmanikandan&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&border=30363D" />
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/deepanrajmanikandan" alt="GitHub Contribution Graph" width="100%" />
-</p>
+</div>
 
-<h3 align="center">✨ Thank You for Visiting My Profile! ✨</h3>
-<p align="center">💙 Keep Learning | Keep Building | Keep Growing 🚀</p>   
+---
+
+## `04` — LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Deepanraj03/">
+
+<img src="https://leetcard.jacoblin.cool/Deepanraj03?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="65%" />
+
+</a>
+
+</div>
+
+---
+
+## `05` — Contribution Graph
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/58A6FF/deepanrajmanikandan" width="100%" />
+
+</div>
+
+---
+
+## `06` — Developer Mindset
+
+<div align="center">
+
+**LEARN → PRACTICE → BUILD → REPEAT**
+
+<br/>
+
+*Consistency is the key to becoming a better developer.*
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=90&section=footer&text=THANKS%20FOR%20VISITING&fontSize=20&fontColor=58A6FF" width="100%" />
+
+</div>
