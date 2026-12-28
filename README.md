@@ -48,11 +48,13 @@ public class Developer {
 ## 💻 Skills
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+
+  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+
   <img src="https://img.shields.io/badge/Data_Structures-Learning-blue?style=flat-square" alt="Data Structures" />
 
   <img src="https://img.shields.io/badge/Problem_Solving-Practicing-green?style=flat-square" alt="Problem Solving" />
-
-  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=flat-square" alt="SQL Learning" />
 </p>
 
 
