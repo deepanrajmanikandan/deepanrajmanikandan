@@ -1,131 +1,111 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:06B6D4&height=230&section=header&text=DEEPANRAJ&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=DEEPANRAJ&fontSize=55&fontColor=58A6FF&animation=fadeIn&fontAlignY=40](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:161B22,100:1F6FEB\&height=200\&section=header\&text=DEEPANRAJ\&fontSize=55\&fontColor=58A6FF\&animation=fadeIn\&fontAlignY=40)" width="100%" />
 
-<br/>
+\<h1>Hey there! 👋 I'm Deepanraj\</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress+%E2%98%95;DSA+Problem+Solver+%F0%9F%A7%A0;Exploring+SQL+%F0%9F%92%BB;Building+My+Future+%F0%9F%9A%80"/>
+\<h3>Aspiring Software Developer 🚀\</h3>
 
-<br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=550&lines=Java+Learner+%E2%98%95;Practicing+Data+Structures+%26+Algorithms;Learning+and+Building+Every+Day;Future+Software+Developer+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=800\&color=58A6FF\&center=true\&vCenter=true\&width=550\&lines=Java+Learner+%E2%98%95;Practicing+Data+Structures+%26+Algorithms;Learning+and+Building+Every+Day;Future+Software+Developer+%F0%9F%9A%80)" />
 
-<img src="https://img.shields.io/badge/Java-Learning-2563EB?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/DSA-Practicing-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SQL-Learning-0891B2?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-</div>
+\</div>
 
 ---
 
-<h2 align="center">🌟 About Me</h2>
+## 👨‍💻 About Me
 
-<div align="center">
+```java
+public class Developer {
 
-### Hey! I'm Deepanraj 👋
+    String name = "Deepanraj";
+    String role = "Aspiring Software Developer";
 
-🎓 AI & Data Science Student
+    String[] learning = {
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL"
+    };
 
-💻 Aspiring Software Developer
+    String goal = "Build. Learn. Improve.";
 
-☕ Learning Java
-
-🧠 Practicing Data Structures & Algorithms
-
-🗄️ Exploring SQL
-
-🚀 Building projects and improving my coding skills.
-
-<br/>
-
-**"Dream Big. Code Smart. Build Something Amazing."**
-
-</div>
+}
+```
 
 ---
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,mysql,git,github,vscode&theme=light"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Problem%20Solving-Practicing-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Data%20Structures-Learning-8B5CF6?style=flat-square"/>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
 
 ---
 
-<h2 align="center">📊 GitHub Dashboard</h2>
+## 📈 GitHub Stats
 
-<div align="center">
+\<div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepanrajmanikandan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=deepanrajmanikandan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF](https://github-readme-stats.vercel.app/api?username=deepanrajmanikandan\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=58A6FF\&icon_color=58A6FF)" />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=deepanrajmanikandan&theme=tokyonight&hide_border=true&border_radius=15"/>
+\<img height="165" src="[https://streak-stats.demolab.com?user=deepanrajmanikandan&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=deepanrajmanikandan\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
 
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepanrajmanikandan&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
+\</div>
 
 ---
 
-<h2 align="center">🏆 LeetCode Journey</h2>
+## 💻 Skills
 
-<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</p>
 
-<a href="https://leetcode.com/u/Deepanraj03/">
-
-<img src="https://leetcard.jacoblin.cool/Deepanraj03?theme=unicorn&font=Fira%20Code&ext=heatmap" width="65%"/>
-
-</a>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/Deepanraj03/">
-
-<img src="https://img.shields.io/badge/Explore_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-
-</a>
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Data_Structures-Learning-blue?style=flat-square](https://img.shields.io/badge/Data_Structures-Learning-blue?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Problem_Solving-Practicing-green?style=flat-square](https://img.shields.io/badge/Problem_Solving-Practicing-green?style=flat-square)" />
+\</p>
 
 ---
 
-<h2 align="center">🔥 Contribution Activity</h2>
+## 🏆 LeetCode Progress
 
-<div align="center">
+\<div align="center">
 
-<img src="https://ghchart.rshah.org/6366F1/deepanrajmanikandan" width="100%"/>
+\<a href="[https://leetcode.com/u/Deepanraj03/](https://leetcode.com/u/Deepanraj03/)">
+&#x20; \<img src="[https://leetcard.jacoblin.cool/Deepanraj03?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Deepanraj03?theme=dark\&font=Fira%20Code\&ext=heatmap)" />
+\</a>
 
-</div>
+\<a href="[https://leetcode.com/u/Deepanraj03/](https://leetcode.com/u/Deepanraj03/)">
+&#x20; \<h3>View My LeetCode Profile ↗\</h3>
+\</a>
 
----
+💡 Practice daily. Improve continuously. 🚀
 
-<h2 align="center">🎯 My Developer Goals</h2>
-
-<div align="center">
-
-| 🌱 Learning | 🚀 Goals |
-|:---:|:---:|
-| Java | Software Developer |
-| SQL | Build Real Projects |
-| DSA | Master Problem Solving |
-| Git & GitHub | Become Industry Ready |
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## 🔥 GitHub Contribution Graph
 
-<h3>💜 Thanks for Visiting My Profile!</h3>
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6366F1&center=true&vCenter=true&width=450&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1"/>
+\<img src="[https://ghchart.rshah.org/58A6FF/deepanrajmanikandan](https://ghchart.rshah.org/58A6FF/deepanrajmanikandan)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:2563EB&height=120&section=footer" width="100%"/>
+\</div>
 
-</div>
+---
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1F6FEB,100:0D1117\&height=120\&section=footer)" width="100%" />
+
+\<h3>✨ Thank You for Visiting My Profile! ✨\</h3>
+
+💙 Keep Learning | Keep Building | Keep Growing 🚀
+
+\</div>
