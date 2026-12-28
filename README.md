@@ -72,11 +72,7 @@ public class Developer {
     View My LeetCode Profile ↗
   </a>
 </p>
-## 📫 Connect With Me
 
-<p align="center">   \<a href="https://www.linkedin.com/in/deepanmanikandan">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>
-
-&#x20; \<a href="mailto\:deepanmanikandan7812@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   </a> </p>
 
 
 <p align="center">
@@ -88,6 +84,18 @@ public class Developer {
 <p align="center">
   <img src="https://ghchart.rshah.org/deepanrajmanikandan" alt="GitHub Contribution Graph" width="100%" />
 </p>
+## 📫 Connect With Me
 
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/deepanmanikandan" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="mailto:deepanmanikandan7812@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+</p>
 <h3 align="center">✨ Thank You for Visiting My Profile! ✨</h3>
 <p align="center">💙 Keep Learning | Keep Building | Keep Growing 🚀</p>  
