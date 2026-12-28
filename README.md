@@ -12,11 +12,21 @@
 
 ## 👨‍💻 About Me
 
-- 🚀 Aspiring Software Developer
-- ☕ Learning Java
-- 🧠 Practicing Data Structures and Algorithms
-- 📚 Improving my problem-solving skills
-- 🎯 Goal: Build real-world projects and grow as a developer
+public class Developer {
+
+    String name = "Deepanraj";
+    String role = "Aspiring Software Developer";
+
+    String[] learning = {
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL"
+    };
+
+    String goal = "Build. Learn. Improve.";
+
+}
 
 ## 🛠️ Tech Stack
 
