@@ -74,4 +74,4 @@
 </p>
 
 <h3 align="center">✨ Thank You for Visiting My Profile! ✨</h3>
-<p align="center">💙 Keep Learning | Keep Building | Keep Growing 🚀</p>   enkku idhula design maatum add pannitha vera edhu change panna vena
+<p align="center">💙 Keep Learning | Keep Building | Keep Growing 🚀</p>  
