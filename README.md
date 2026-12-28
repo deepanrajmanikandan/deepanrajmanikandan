@@ -11,7 +11,7 @@
 ---
 
 ## 👨‍💻 About Me
-
+```java
 public class Developer {
 
     String name = "Deepanraj";
@@ -27,6 +27,7 @@ public class Developer {
     String goal = "Build. Learn. Improve.";
 
 }
+```
 
 ## 🛠️ Tech Stack
 
